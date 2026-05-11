@@ -1,0 +1,24 @@
+public class Fibonacci {
+
+    public static void printSeries(Integer n) {
+        
+        Integer a = 0;
+        Integer b = 1;
+
+        System.debug('Fibonacci Series:');
+
+        for(Integer i = 1; i <= n; i++) {
+            System.debug(a);
+            
+            Integer c = a + b;
+            a = b;
+            b = c;
+        }
+    }
+}
+
+------------------------------------------------------------
+
+Run in Execute Anonymous Window
+
+Fibonacci.printSeries(5);

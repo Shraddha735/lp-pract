@@ -1,0 +1,67 @@
+Create EC2 instance then perform following steps
+--------------------------------------------------------
+
+Step 10: Install MobaXterm
+
+Download and install:
+
+Download MobaXterm
+
+Step 11: Open MobaXterm
+
+Launch the application.
+
+Step 12: Create SSH Session
+
+Click:
+
+Session → SSH
+Step 13: Enter EC2 Details
+Remote Host
+
+Enter:
+
+EC2 Public IP
+
+Example:
+
+3.110.xxx.xxx
+Specify Username
+
+For Ubuntu:
+
+ubuntu
+
+For Amazon Linux:
+
+ec2-user
+Step 14: Use Private Key Authentication
+
+Go to:
+
+Advanced SSH Settings
+
+Enable:
+
+Use private key
+Select downloaded .pem file.
+Step 15: Connect
+
+Click:
+
+OK
+-----------------------------------------------------------
+
+sudo yum update -y
+sudo yum install httpd -y
+sudo systemctl start httpd
+sudo systemctl enable httpd
+
+-----------------------------------------------------------
+
+Open browser and enter:
+
+http://<EC2-Public-IP>
+
+You should see Apache default page.
+

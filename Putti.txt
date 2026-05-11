@@ -1,0 +1,21 @@
+•Ec2 dashbord
+•Launch instance
+•Name instance
+•AMI - linux
+•Instance type - t3 micro
+•Key value pair - RSA,  .pem
+•Click create instance
+•Click on instance and then connect, copy public ipv4 address and username 
+•Inside putty gen click on load ,select pem file in all files then ok
+•Save private key, yes, give name to ppk file, save in download 
+------------------------------------------------------------------------------------
+Two computers= putty
+Key🗝️= Puttygen
+------------------------------------------------------------------------------------
+•Open putty, paste ip adress, keep ssh, click on plus ssh, auth, credentials 
+•Browse .ppk file, open
+•Enter username on terminal(ec2-user)
+Eg.ubuntu
+whoami
+
+Download putty from putty.org

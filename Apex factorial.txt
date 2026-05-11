@@ -1,0 +1,46 @@
+Steps to Create Factorial Application
+Step 1: Login to Salesforce
+Open Salesforce Developer Account
+Login with your credentials
+Step 2: Open Developer Console
+Click Gear Icon (⚙) on top-right
+Select Developer Console
+Step 3: Create Apex Class
+In Developer Console:
+Click File → New → Apex Class
+
+Enter Class Name:
+
+FactorialCalculator
+Click OK
+
+Apex Program for Factorial Calculation
+
+public class Fact {
+    public static void Factorial(Integer num){
+        Integer fact = 1;
+
+        for(Integer i = 1; i <= num; i++){
+            fact = fact * i;
+        }
+
+        System.debug('Factorial of ' + num + ' = ' + fact);
+    }
+}
+
+
+Step 4: Execute the Program
+In Developer Console:
+Click Debug → Open Execute Anonymous Window
+Enter the following code:
+
+Fact.Factorial(5);
+
+Click Execute
+Step 5: View Output
+Open Logs
+Check Debug Output
+
+Output:
+
+Factorial of 5 is: 120
